@@ -11,54 +11,28 @@ mailing-list e-mail (RESECON, CWAE, AAEA sections, ARE Grads) when Gmail credent
 Runs every third day at 12:00 America/Los_Angeles via GitHub Actions (manual runs any time from the Actions tab).
 
 
-_Last run: 2026-12-04. Active postings passing the filter: 1180 (27 new today)._
+_Last run: 2026-12-07. Active postings passing the filter: 1173 (13 new today)._
 
 | Source | Fetched | Status |
 |---|---|---|
-| joe | 834 | ok |
-| ejm | 251 | ok |
-| chronicle | 285 | ok |
+| joe | 835 | ok |
+| ejm | 246 | ok |
+| chronicle | 279 | ok |
 | substack | 18 | ok (live fetch failed; cached feed) |
 | aere | 4 | ok |
-| gmail | 45 | ok (imap login ok; 149 list e-mails scanned, 1 new postings) |
+| gmail | 46 | ok (imap login ok; 140 list e-mails scanned, 1 new postings) |
 | aaea | 14 | ok |
-| inomics | 112 | ok |
+| inomics | 111 | ok |
 | econjobs | 13 | ok (live feed unavailable (HTTP 429, HTML page); cached feed) |
 
 ## Next 60 deadlines
 
 | Deadline | Position | Institution | Location | Fields | Type | New |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | Assistant Professor - Applied Microeconomics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478141) | Fordham University | New York | International/Trade, Labor, Agricultural/Environmental | Tenure-track |  |
-| 2026-12-04 | Assistant Professor - Macroeconomics, Monetary Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478018) | Fordham University | New York | Macro, International/Trade | Tenure-track |  |
-| 2026-12-04 | Faculty Position in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478271) | KAIST College of Business | South Korea | Micro | Tenure-track |  |
-| 2026-12-04 | Tenure-Track Faculty [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478533) | KDI School of Public Policy and Management | South Korea | Other, Development, International/Trade | Tenure-track |  |
-| 2026-12-04 | Associate Research Fellow [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477870) | Korea Institute of Local Finance | South Korea | Micro, Macro, Public | Industry/Nonprofit |  |
-| 2026-12-04 | Full Professor, Associate Professor, and Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478170) | Tsinghua University | China | Finance, Any Field | Tenure-track |  |
-| 2026-12-04 | Postdoctoral Fellowship S.V. Ciriacy‐Wantrup [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478351) | University of California Berkeley | California | Natural Resources, Political Economy | Postdoc |  |
-| 2026-12-04 | Postdoctoral Research Economist (One-Year Extended Term Consultant) [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478598) | World Bank | District of Columbia | Development, Any Field | Postdoc |  |
-| 2026-12-05 | Assistant or Associate Professor, Universitat de les Illes Balears [EJM](https://econjobmarket.org/positions/12847) | Departament d'Economia de l'Empresa Universitat de les Illes Balears | Spain | Finance | Tenure-track |  |
-| 2026-12-05 | Assistant Professor / Associate Professor / Professor / [EJM](https://econjobmarket.org/positions/12225) | Department of Economic Sciences Indian Institute of Science Education and Research Bhopal | India | Any Field | Tenure-track |  |
-| 2026-12-05 | Assistant Professor [EJM](https://econjobmarket.org/positions/13021) | Economics, Finance & Statistics Collegio Carlo Alberto | Italy | Finance, Any Field | Tenure-track |  |
-| 2026-12-05 | Economist [EJM](https://econjobmarket.org/positions/12685) | Federal Reserve Bank of St. Louis | Missouri | Development, Labor, Public | Government/IO |  |
-| 2026-12-05 | Professor And Chair [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478394) | Iowa State University | Iowa | Agricultural/Environmental, Any Field | Tenure-track |  |
-| 2026-12-05 | Quantitative Researcher/Economist - Human Services [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478507) | Mathematica, Inc. | United States | Public, Health, Development | Industry/Nonprofit |  |
-| 2026-12-06 | Tenure-Track Assistant Professor(s) Position in Economics [EJM](https://econjobmarket.org/positions/12976) | Department of Economics University of Southern Denmark | Denmark | Agricultural, Environmental, Energy | Tenure-track |  |
-| 2026-12-06 | Postdoctoral Scholar [EJM](https://econjobmarket.org/positions/12961) | Economics Stockholm University | Sweden | Finance, Macro | Postdoc |  |
-| 2026-12-06 | Research Fellow (Economics) [EJM](https://econjobmarket.org/positions/13045) | Economics University of Warwick | United Kingdom | Public | Postdoc |  |
-| 2026-12-06 | Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477744) | El Colegio de México | Mexico | Any Field | Tenure-track |  |
-| 2026-12-06 | Assistant Professor of Department of Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478618) [EJM](https://econjobmarket.org/positions/13049) | Georgetown University | District of Columbia | Econometrics | Tenure-track |  |
-| 2026-12-06 | Postdoctoral Fellowship [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477558) | Mansueto Institute for Urban Innovation at the University of Chicago | Illinois | Development, Urban/Regional, Econometrics | Postdoc |  |
-| 2026-12-06 | Assistant Professors in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478491) | Nottingham University Business School China (NUBS China) | China | Any Field | Tenure-track |  |
-| 2026-12-06 | Postdoctoral Scholar [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478543) | University of Chicago | Illinois | Micro, Development | Postdoc |  |
-| 2026-12-06 | Full Professor (W3) of Household Finance [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478139) [INOMICS](https://inomics.com/job/full-professor-w3-of-household-finance-1555394) | University of Hohenheim | Germany | Finance, Micro, Behavioral/Experimental | Tenure-track |  |
-| 2026-12-06 | Postdoctoral Researcher Organisational Design, RCTs with firms (f/m/d, 100%) [EJM](https://econjobmarket.org/positions/12981) | Various departments ZEW - Leibniz Centre for European Economic Research | Germany | Behavioral/Experimental | Postdoc |  |
 | 2026-12-07 | Postdoctoral Research Associate in Population Studies [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478314) | Brown University | Rhode Island | Health, Labor, Any Field | Postdoc |  |
-| 2026-12-07 | Lecturer / Senior Lecturer in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478445) [EJM](https://econjobmarket.org/positions/12953) | Deakin University | Australia | International/Trade, Macro, Micro | Visiting/Teaching |  |
 | 2026-12-07 | Assistant Professor Position in Economics (Tenure-Track) [EJM](https://econjobmarket.org/positions/13011) | Department of Applied Economics Universitat de les Illes Balears | Spain | Macro, Econometrics, Law & Economics | Tenure-track |  |
 | 2026-12-07 | PhD Economist [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477964) | Emmis | Indiana | Econometrics, Micro, Industrial Organization | Industry/Nonprofit |  |
-| 2026-12-07 | Two Assistant Professors Positions in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478492) [EJM](https://econjobmarket.org/positions/12731) | IESE Business School | Spain | Any Field | Tenure-track |  |
-| 2026-12-07 | Assistant Professor - Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478439) | London Business School | United Kingdom | Macro, International/Trade, Development | Tenure-track |  |
+| 2026-12-07 | Two Assistant Professors Positions in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478492) | IESE Business School | Spain | Any Field | Tenure-track |  |
 | 2026-12-07 | Assistant Professor / Associate Professor / Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478588) | Nankai University | China | Any Field | Tenure-track |  |
 | 2026-12-07 | Post-Doctoral Fellow, Economics of Talent [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478611) | National Bureau of Economic Research | Massachusetts | Health, Development, Education | Postdoc |  |
 | 2026-12-07 | Post-Doctoral Fellow, Long-Term Fiscal Policy [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478046) | National Bureau of Economic Research | Massachusetts | Macro, Public, Labor | Postdoc |  |
@@ -66,8 +40,6 @@ _Last run: 2026-12-04. Active postings passing the filter: 1180 (27 new today)._
 | 2026-12-07 | Post-Doctoral Fellow [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478033) | National Bureau of Economic Research | Massachusetts | Public, Health, Labor | Postdoc |  |
 | 2026-12-07 | Post-Doctoral Fellow [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478034) | National Bureau of Economic Research | Massachusetts | Micro, Macro, Public | Postdoc |  |
 | 2026-12-07 | Open-rank Professor of Entrepreneurship, Tenure - Stern at NYUAD [CHRONICLE](https://jobs.chronicle.com/job/38051570/professor-of-entrepreneurship-tenured-tenure-track-open-rank-stern-at-nyuad/) | New York University Abu Dhabi | United Arab Emirates | Finance | Tenure-track |  |
-| 2026-12-07 | Postdoctoral Research Associate, Global Health Program [CHRONICLE](https://jobs.chronicle.com/job/38063937/postdoctoral-research-associate-global-health-program-/) | Princeton Center for Health and Wellbeing, School of Public and International Affairs | New Jersey | Health, Labor | Postdoc |  |
-| 2026-12-07 | Visiting Fellows, Princeton Center for Health and Wellbeing [CHRONICLE](https://jobs.chronicle.com/job/38063911/visiting-fellows-princeton-center-for-health-and-wellbeing-/) | Princeton Center for Health and Wellbeing, School of Public and International Affairs | New Jersey | Health | Visiting/Teaching |  |
 | 2026-12-07 | Postdoctoral Researcher – Industrial Organization (ANR Thin Markets) [EJM](https://econjobmarket.org/positions/13080) | THEMA (Theorie Economique, Modelisation et Applications) CY Cergy Paris Université | France | Industrial Organization | Postdoc |  |
 | 2026-12-08 | Postdoctoral position in macroeconomics [EJM](https://econjobmarket.org/positions/13069) | Department of Economics Ghent University | Belgium | Macro | Postdoc |  |
 | 2026-12-08 | Assistant/Associate/Full Professor in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477790) | Peking University HSBC Business School | China | Development, Urban/Regional, Labor | Tenure-track |  |
@@ -86,8 +58,36 @@ _Last run: 2026-12-04. Active postings passing the filter: 1180 (27 new today)._
 | 2026-12-10 | Associate Researcher or Researcher;Postdoc [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478534) | Sichuan University | China | Industrial Organization, Economic History, Urban/Regional | Postdoc |  |
 | 2026-12-10 | Associate Professor/ Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477859) | UC Irvine | California | Environmental, Health, Any Field | Tenure-track |  |
 | 2026-12-10 | Associate Professor / Professor, Applied Economics and Munk Chair in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478226) [EJM](https://econjobmarket.org/positions/12860) | University of Toronto | Canada | Macro, International/Trade, Public | Tenure-track |  |
-| 2026-12-10 | Visiting Professor in the Field of Economics [INOMICS](https://inomics.com/job/visiting-professor-in-the-field-of-economics-1555979) | University of Tsukuba | Unknown | Econometrics, Political Economy | Visiting/Teaching |  |
+| 2026-12-10 | Visiting Professor in the Field of Economics [INOMICS](https://inomics.com/job/visiting-professor-in-the-field-of-economics-1555979) | University of Tsukuba | Japan | Econometrics, Political Economy | Visiting/Teaching |  |
 | 2026-12-11 | Associate Research Fellow [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478070) | Korea Energy Economics Institute | South Korea | Econometrics, Micro, Macro | Tenure-track |  |
 | 2026-12-11 | Associate Research Fellow Positions (KEEI) [EJM](https://econjobmarket.org/positions/13020) | Korea Energy Economics Institute | Republic of | Any Field | Industry/Nonprofit |  |
+| 2026-12-11 | Assistant Professor of Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478498) | Loyola University Chicago | Illinois | Labor | Tenure-track |  |
+| 2026-12-11 | Economics, Assistant Professor (Labor Economics), Tenure Track [CHRONICLE](https://jobs.chronicle.com/job/38060205/economics-assistant-professor-labor-economics-tenure-track/) | Loyola University Chicago | Illinois | Labor, Macro, Econometrics | Tenure-track |  |
+| 2026-12-11 | PwC Transfer Pricing PhD - Senior Associate - Summer/Fall 2027 [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478122) | PricewaterhouseCoopers LLP (PwC) | Georgia | Micro, Macro, International/Trade | Tenure-track |  |
+| 2026-12-11 | Lecturer in Economics (Assistant Professor) [EJM](https://econjobmarket.org/positions/12856) | School of Economics University of Bristol | United Kingdom | Any Field | Visiting/Teaching |  |
+| 2026-12-11 | Assistant/Associate and Full Professor in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478415) | School of International Trade and Economics, UIBE | China | Environmental, Public, International/Trade | Tenure-track |  |
+| 2026-12-11 | Open Rank Faculty; Data Analytics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478268) [CHRONICLE](https://jobs.chronicle.com/job/38051017/tenure-track-open-rank-faculty-in-data-analytics/) | University of North Alabama | Alabama | Econometrics, Finance, Any Field | Tenure-track |  |
+| 2026-12-11 | Assistant Professor of Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478594) | University of North Texas | Texas | Environmental, Natural Resources, International/Trade | Tenure-track |  |
+| 2026-12-12 | Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478550) | Harvard Business School | Massachusetts | Micro, Behavioral/Experimental | Tenure-track |  |
+| 2026-12-12 | Assistant, Associate, or Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477690) | National Central University | Taiwan | Health, Micro, Industrial Organization | Tenure-track |  |
+| 2026-12-13 | Visiting researcher [INOMICS](https://inomics.com/job/visiting-researcher-1555236) | Bank of Estonia | Estonia | Micro, International/Trade, Public | Government/IO |  |
+| 2026-12-13 | Postdoctoral Research Fellow in Economics [EJM](https://econjobmarket.org/positions/12986) | Faculty of Management and Business Tampere University | Finland | Any Field | Postdoc |  |
+| 2026-12-13 | Assistant Professor of Economics & Business [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478322) | Hampden-Sydney College | Virginia | Micro, Econometrics, Environmental | Tenure-track |  |
+| 2026-12-13 | Tenure-track Faculty Positions in Finance [EJM](https://econjobmarket.org/positions/12823) | School of Finance Shanghai University of Finance and Economics | China | Finance | Tenure-track |  |
+| 2026-12-13 | Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478608) | University of New Mexico | New Mexico | Health, Labor | Tenure-track |  |
+| 2026-12-14 | Lecturer/Senior Lecturer (Assistant Professor) Finance [EJM](https://econjobmarket.org/positions/12992) | Business School University of Sydney | Australia | Finance | Visiting/Teaching |  |
+| 2026-12-14 | Assistant Professorship in Finance [EJM](https://econjobmarket.org/positions/12921) | Department of Economics and Business Economics, School of Business and Social Sciences Aarhus University | Denmark | Finance | Tenure-track |  |
+| 2026-12-14 | Post-Doctoral Fellowships in Economics of Education [EJM](https://econjobmarket.org/positions/12725) | Department of Economics and Business Economics, School of Business and Social Sciences Aarhus University | Denmark | Health, Education | Postdoc |  |
+| 2026-12-14 | Post-Doc in Energy Economics, the Climate and the Green Energy Transition [EJM](https://econjobmarket.org/positions/12727) | Department of Economics and Business Economics, School of Business and Social Sciences Aarhus University | Denmark | Agricultural, Environmental, Energy | Postdoc |  |
+| 2026-12-14 | Post-Doctoral Fellowship in Econometrics [EJM](https://econjobmarket.org/positions/12729) | Department of Economics and Business Economics, School of Business and Social Sciences Aarhus University | Denmark | Econometrics | Postdoc |  |
+| 2026-12-14 | Post-Doc in the Automation and Labor Market in the Global Economy [EJM](https://econjobmarket.org/positions/12730) | Department of Economics and Business Economics, School of Business and Social Sciences Aarhus University | Denmark | Labor, International/Trade | Postdoc |  |
+| 2026-12-14 | Post-Doctoral Fellowship in Microeconomic Theory/Decision Theory [EJM](https://econjobmarket.org/positions/12732) | Department of Economics and Business Economics, School of Business and Social Sciences Aarhus University | Denmark | Micro | Postdoc |  |
+| 2026-12-15 | Lecturer/Senior Lecturer in Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477886) [EJM](https://econjobmarket.org/positions/12610) [ECONJOBS](https://econ-jobs.com/job-offer/lecturer-senior-lecturer-in-economics/) | Australian National University | Australia | Econometrics, Any Field | Visiting/Teaching |  |
+| 2026-12-15 | Assistant Professor - Macroeconomics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478339) | Bridgewater State University | Massachusetts | Macro | Tenure-track |  |
+| 2026-12-15 | Assistant Professor - Macroeconomics, Department of Economics [CHRONICLE](https://jobs.chronicle.com/job/38052491/assistant-professor-macroeconomics-department-of-economics/) | Bridgewater State University | Massachusetts | Macro | Tenure-track |  |
+| 2026-12-15 | Two Postdoctoral Positions in Industrial Organization [EJM](https://econjobmarket.org/positions/12940) | Department of Economics University of Mannheim | Germany | Micro, Industrial Organization | Postdoc |  |
+| 2026-12-15 | Assistant Professor/Associate Professor/Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478252) | Dongbei University of Finance and Economics | China | Any Field | Tenure-track |  |
+| 2026-12-15 | Postdoctoral Researcher in Environmental Economics, Economic Geography [EJM](https://econjobmarket.org/positions/13087) | Economics Department ESSEC Business School | France | Agricultural, Environmental, Energy | Postdoc |  |
+| 2026-12-15 | Faculty Positions at the Faculty of Arts and Social Sciences, Sabanci University [EJM](https://econjobmarket.org/positions/12770) | Economics Program Sabancı University | Turkey | Any Field | Tenure-track |  |
 
 _Table shows the next deadlines only; use the dashboard for filtering by field, region, type, and source._
