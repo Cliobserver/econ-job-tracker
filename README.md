@@ -11,41 +11,24 @@ mailing-list e-mail (RESECON, CWAE, AAEA sections, ARE Grads) when Gmail credent
 Runs every third day at 12:00 America/Los_Angeles via GitHub Actions (manual runs any time from the Actions tab).
 
 
-_Last run: 2026-12-16. Active postings passing the filter: 1179 (18 new today)._
+_Last run: 2026-12-19. Active postings passing the filter: 1197 (25 new today)._
 
 | Source | Fetched | Status |
 |---|---|---|
-| joe | 854 | ok |
-| ejm | 228 | ok |
-| chronicle | 278 | ok |
+| joe | 860 | ok |
+| ejm | 230 | ok |
+| chronicle | 274 | ok |
 | substack | 18 | ok (live fetch failed; cached feed) |
 | aere | 5 | ok |
-| gmail | 53 | ok (imap login ok; 141 list e-mails scanned, 3 new postings) |
-| aaea | 15 | ok |
-| inomics | 110 | ok |
+| gmail | 60 | ok (imap login ok; 143 list e-mails scanned, 7 new postings) |
+| aaea | 17 | ok |
+| inomics | 113 | ok |
 | econjobs | 13 | ok (live feed unavailable (HTTP 429, HTML page); cached feed) |
 
 ## Next 60 deadlines
 
 | Deadline | Position | Institution | Location | Fields | Type | New |
 |---|---|---|---|---|---|---|
-| 2026-12-16 | Two Postdoctoral Positions in Applied Microeconomics and Economics of Crime [EJM](https://econjobmarket.org/positions/13054) | School of Business and Economics Linnéuniversitetets | Sweden | Labor | Postdoc |  |
-| 2026-12-16 | Research Associate / PhD Student / PostDoc (m/f/x) [INOMICS](https://inomics.com/job/research-associate-phd-student-postdoc-mfx-1555684) | Technische Universität Dresden | Germany | Macro, Finance, Any Field | Postdoc |  |
-| 2026-12-17 | Faculty Positions in Environmental Management [GMAIL](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478529) | Peking University (No. 14 in the 2026 QS World Rankings) | Unknown | Environmental | Tenure-track |  |
-| 2026-12-17 | Professor or Associate/Assistant Professor in Macroeconomics [EJM](https://econjobmarket.org/positions/12993) | School of Economics University of Turku | Finland | Macro | Tenure-track |  |
-| 2026-12-17 | Teaching Assistant Professor of Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478596) | University of Arkansas | Arkansas | Econometrics, Micro, Macro | Visiting/Teaching |  |
-| 2026-12-17 | Assistant or Associate Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478605) | University of Texas at Dallas | Texas | Econometrics, Health | Tenure-track |  |
-| 2026-12-18 | Postdoc position Inclusive Prosperity Initiative [EJM](https://econjobmarket.org/positions/13097) | Applied Economics Erasmus University Rotterdam | Netherlands | Health, Education | Postdoc |  |
-| 2026-12-18 | Lecturer (1+2yrs) in Applied Economics [EJM](https://econjobmarket.org/positions/13100) | Applied Economics Erasmus University Rotterdam | Netherlands | Health, Education, Behavioral/Experimental | Visiting/Teaching |  |
-| 2026-12-18 | Assistant Professor of Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478577) [CHRONICLE](https://jobs.chronicle.com/job/38065646/assistant-professor-of-economics/) | Ball State University | Indiana | Labor, Public, Urban/Regional | Tenure-track |  |
-| 2026-12-18 | Assistant Professor of Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478579) [CHRONICLE](https://jobs.chronicle.com/job/38017092/assistant-associate-professor-economics/) | Ball State University | Indiana | Any Field, Finance, Macro | Tenure-track |  |
-| 2026-12-18 | Health Policy Analyst — Quantitative Modeling and Research [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478559) | Congressional Budget Office | District of Columbia | Health, Public, Econometrics | Government/IO |  |
-| 2026-12-18 | Dartmouth Globalization Post-Doctoral Fellow [EJM](https://econjobmarket.org/positions/12875) | Economics Department Dartmouth College | New Hampshire | International/Trade | Postdoc |  |
-| 2026-12-18 | Postdoc in Behavioral & Climate Economics and Decision-Making under Uncertainty [EJM](https://econjobmarket.org/positions/13000) | IÉSEG School of Management | France | Agricultural, Environmental, Energy | Postdoc |  |
-| 2026-12-18 | International Economist [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478631) [CHRONICLE](https://jobs.chronicle.com/job/38069218/international-economist/) | National Foreign Affairs Training Center; U.S. Department of State | Virginia | International/Trade, Any Field | Tenure-track |  |
-| 2026-12-18 | Assistant Professor AD-3/Associate Professor AD-5/Professor AD-7 [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478545) | The Naval Postgraduate School | California | Public, Finance, Any Field | Tenure-track |  |
-| 2026-12-18 | Economist [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478381) | White House Office of Management and Budget | District of Columbia | Econometrics, Micro, Macro | Industry/Nonprofit |  |
-| 2026-12-18 | Assistant Professor, Associate Professor, and Full Professor, [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478624) | Zhongnan University of Economics and Law (ZUEL) | China | Econometrics, Finance, Public | Tenure-track |  |
 | 2026-12-19 | Postdoctoral Position in Environmental Economics [EJM](https://econjobmarket.org/positions/13043) | Department of Management, Technology, and Economics ETH Zurich | Switzerland | Agricultural, Environmental, Energy | Postdoc |  |
 | 2026-12-19 | 1 Post-Doc Researcher - IGIER Research Center - Università Bocconi [EJM](https://econjobmarket.org/positions/13058) | Economics Bocconi University | Italy | Labor, Public, Political Economy | Postdoc |  |
 | 2026-12-20 | Assistant Professor (tenure track) in Finance [EJM](https://econjobmarket.org/positions/13050) | Department of Finance Aalto University | Finland | Finance | Tenure-track |  |
@@ -89,5 +72,22 @@ _Last run: 2026-12-16. Active postings passing the filter: 1179 (18 new today)._
 | 2026-12-31 | Assistant Professor in Finance [EJM](https://econjobmarket.org/positions/13081) | Faculty of Law, Economics and Finance University of Luxembourg | Luxembourg | Finance | Tenure-track |  |
 | 2026-12-31 | Principal Economist/Principal Economist and Policy Advisor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478292) [EJM](https://econjobmarket.org/positions/12828) | Federal Reserve Bank of Boston | Massachusetts | Macro | Government/IO |  |
 | 2026-12-31 | Clinical Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478704) [CHRONICLE](https://jobs.chronicle.com/job/38073144/clinical-assistant-professor/) [INOMICS](https://inomics.com/job/clinical-assistant-professor-1556132) | Georgia State University | Georgia | Education, Any Field, Urban/Regional | Visiting/Teaching |  |
+| 2026-12-31 | Postdoctoral Fellow, HBS AI Institute [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478617) | Harvard Business School | Massachusetts | Econometrics, Behavioral/Experimental, Any Field | Postdoc |  |
+| 2026-12-31 | Assistant/Associate/Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478275) | Hunan University | China | Micro, Macro, International/Trade | Tenure-track |  |
+| 2026-12-31 | International Research Fellow [EJM](https://econjobmarket.org/positions/12348) | Institute for Economic and Social Research (IESR) Jinan University | China | International/Trade, Econometrics, Any Field | Postdoc |  |
+| 2026-12-31 | Full Time Economist 2027 [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477945) | Keystone | Massachusetts | Industrial Organization, Econometrics, Finance | Industry/Nonprofit |  |
+| 2026-12-31 | Economist [EJM](https://econjobmarket.org/positions/12679) | Keystone Strategy | United Kingdom | Micro, Econometrics, Industrial Organization | Industry/Nonprofit |  |
+| 2026-12-31 | Assistant Professor/Associate Professor/Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478466) | Liaoning University | China | Any Field | Tenure-track |  |
+| 2026-12-31 | Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478666) | NanKai University | China | Health, Development, Macro | Tenure-track |  |
+| 2026-12-31 | Professor, Associate Professor, Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477791) | National Chengchi University | Taiwan | Finance, Any Field | Tenure-track |  |
+| 2026-12-31 | Financial Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477832) | New College of Florida | Florida | Finance | Tenure-track |  |
+| 2026-12-31 | Postdoctoral Researcher [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477990) | New York University Abu Dhabi | United Arab Emirates | Econometrics, Behavioral/Experimental, Micro | Postdoc |  |
+| 2026-12-31 | Assistant Professor of Economics, Tenure/Track [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478448) | New York University Abu Dhabi | United Arab Emirates | Any Field | Tenure-track |  |
+| 2026-12-31 | Senior Faculty Position of Economics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478223) | New York University Arts and Science | New York | Any Field | Tenure-track |  |
+| 2026-12-31 | Associate, Portfolio Analytics \| PGIM Strategic Capital Group (Hybrid/Newark,NJ) [EJM](https://econjobmarket.org/positions/12912) | PGIM | New Jersey | Finance | Industry/Nonprofit |  |
+| 2026-12-31 | Assistant, Associate and Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478529) | Peking University | China | Public, Environmental, Natural Resources | Tenure-track |  |
+| 2026-12-31 | Assistant Professor / Associate Professor / Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478398) | Renmin University of China | China | Public, Macro, Finance | Tenure-track |  |
+| 2026-12-31 | Junior Economist [EJM](https://econjobmarket.org/positions/12810) [INOMICS](https://inomics.com/job/junior-economist-1555476) | STATEC Research ASBL | Luxembourg | Micro | Industry/Nonprofit |  |
+| 2026-12-31 | Full-Time Academic Position in Machine Learning, Data Analytics & AI [EJM](https://econjobmarket.org/positions/13079) | Solvay Brussels School Economics and Management Université Libre de Bruxelles | Belgium | Econometrics | Tenure-track |  |
 
 _Table shows the next deadlines only; use the dashboard for filtering by field, region, type, and source._
