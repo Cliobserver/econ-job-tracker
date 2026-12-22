@@ -11,34 +11,30 @@ mailing-list e-mail (RESECON, CWAE, AAEA sections, ARE Grads) when Gmail credent
 Runs every third day at 12:00 America/Los_Angeles via GitHub Actions (manual runs any time from the Actions tab).
 
 
-_Last run: 2026-12-19. Active postings passing the filter: 1197 (25 new today)._
+_Last run: 2026-12-22. Active postings passing the filter: 1209 (21 new today)._
 
 | Source | Fetched | Status |
 |---|---|---|
-| joe | 860 | ok |
-| ejm | 230 | ok |
-| chronicle | 274 | ok |
+| joe | 872 | ok |
+| ejm | 232 | ok |
+| chronicle | 275 | ok |
 | substack | 18 | ok (live fetch failed; cached feed) |
 | aere | 5 | ok |
-| gmail | 60 | ok (imap login ok; 143 list e-mails scanned, 7 new postings) |
-| aaea | 17 | ok |
-| inomics | 113 | ok |
+| gmail | 60 | ok (imap login ok; 127 list e-mails scanned, 1 new postings) |
+| aaea | 16 | ok |
+| inomics | 115 | ok |
 | econjobs | 13 | ok (live feed unavailable (HTTP 429, HTML page); cached feed) |
 
 ## Next 60 deadlines
 
 | Deadline | Position | Institution | Location | Fields | Type | New |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | Postdoctoral Position in Environmental Economics [EJM](https://econjobmarket.org/positions/13043) | Department of Management, Technology, and Economics ETH Zurich | Switzerland | Agricultural, Environmental, Energy | Postdoc |  |
-| 2026-12-19 | 1 Post-Doc Researcher - IGIER Research Center - Università Bocconi [EJM](https://econjobmarket.org/positions/13058) | Economics Bocconi University | Italy | Labor, Public, Political Economy | Postdoc |  |
-| 2026-12-20 | Assistant Professor (tenure track) in Finance [EJM](https://econjobmarket.org/positions/13050) | Department of Finance Aalto University | Finland | Finance | Tenure-track |  |
-| 2026-12-20 | Postdoctoral Researcher/Research Economist AI & Robotics [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478625) [EJM](https://econjobmarket.org/positions/13040) | Ellison Institute Technology, Oxford | United Kingdom | Micro | Postdoc |  |
-| 2026-12-20 | Assistant Professors [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478677) | University of International Business and Economics | China | International/Trade | Tenure-track |  |
 | 2026-12-22 | Assistant Professor (Economics) [INOMICS](https://inomics.com/job/assistant-professor-economics-1556026) | UMass Boston | Massachusetts | Health, Education | Tenure-track |  |
 | 2026-12-23 | Postdoctoral Scholar in Talent Economics [EJM](https://econjobmarket.org/positions/13088) | Department of Economics Ca' Foscari University Venice | Italy | Development, Labor, Macro | Postdoc |  |
 | 2026-12-23 | Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478670) | University of Massachusetts Boston | Massachusetts | Health, Econometrics, Any Field | Tenure-track |  |
 | 2026-12-24 | Assistant Professor, Associate Professor, and Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478552) | University of International Business and Economics | China | International/Trade, Macro, Econometrics | Tenure-track |  |
 | 2026-12-24 | Assistant/Associate and Full Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478665) | University of International Business and Economics (UIBE) | China | International/Trade, Finance, Macro | Tenure-track |  |
+| 2026-12-25 | Data Scientist, Financials [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477695) | Freestone Grove Partners | California | Finance, Macro, Econometrics | Industry/Nonprofit |  |
 | 2026-12-25 | Mid-Career Faculty, Biostatistics [CHRONICLE](https://jobs.chronicle.com/job/38063460/mid-career-faculty-biostatistics/) | University of Utah | Utah | Health, Econometrics | Tenure-track |  |
 | 2026-12-26 | Full-Time Faculty Positions in Economics [CHRONICLE](https://jobs.chronicle.com/job/38072043/full-time-faculty-positions-in-economics/) | American University of Armenia Fund | AM | Macro, Econometrics | Tenure-track |  |
 | 2026-12-26 | JUNIOR LEADER GROUP RESEARCHER (GLJun_WEG) [INOMICS](https://inomics.com/job/junior-leader-group-researcher-gljun-weg-1556004) | Catalan Institute for Water Research | Spain | Any Field | Industry/Nonprofit |  |
@@ -89,5 +85,9 @@ _Last run: 2026-12-19. Active postings passing the filter: 1197 (25 new today)._
 | 2026-12-31 | Assistant Professor / Associate Professor / Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478398) | Renmin University of China | China | Public, Macro, Finance | Tenure-track |  |
 | 2026-12-31 | Junior Economist [EJM](https://econjobmarket.org/positions/12810) [INOMICS](https://inomics.com/job/junior-economist-1555476) | STATEC Research ASBL | Luxembourg | Micro | Industry/Nonprofit |  |
 | 2026-12-31 | Full-Time Academic Position in Machine Learning, Data Analytics & AI [EJM](https://econjobmarket.org/positions/13079) | Solvay Brussels School Economics and Management Université Libre de Bruxelles | Belgium | Econometrics | Tenure-track |  |
+| 2026-12-31 | Faculty Appointment in International Security [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478101) | Stanford University | California | International/Trade | Tenure-track |  |
+| 2026-12-31 | Postdoctoral Researcher (3 Years) – Transport / Urban Economics / Data Science [EJM](https://econjobmarket.org/positions/12485) | THEMA (Theorie Economique, Modelisation et Applications) CY Cergy Paris Université | France | Agricultural, Environmental, Energy | Postdoc |  |
+| 2026-12-31 | Professor / Associate Professor / Assistant Professor [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477636) | The Chinese University of Hong Kong | Hong Kong | Any Field | Tenure-track |  |
+| 2026-12-31 | Applied Research Director and Assistant Vice President Community Development & Engagement [JOE](https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477957) [INOMICS](https://inomics.com/job/applied-research-director-and-assistant-vice-president-community-development-engagement-1555265) | The Federal Reserve Bank of Minneapolis | Minnesota | Public, Micro, Development | Government/IO |  |
 
 _Table shows the next deadlines only; use the dashboard for filtering by field, region, type, and source._
